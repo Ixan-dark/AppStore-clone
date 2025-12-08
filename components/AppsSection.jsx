@@ -30,8 +30,16 @@ const AppsSection = ({ refreshing }) => {
     }
   }, [refreshing]);
 
+    // Function to navigate to event details page
+  const navigateToApptDetails = useCallback((item) => {
+    router.push({
+      pathname: "screens/AppDetails", // Removed the leading dot and slash
+      params: { param: JSON.stringify(item) }
+    });
+  }, [router])
+
   const renderAnnouncement = ({ item }) => (
-    <Pressable onPress={() => router.push("/Screens/AppDetails")}>
+    <Pressable onPress={() => navigateToApptDetails(item)}>
       <View style={{
         flexDirection: "row",
         alignItems: "center",

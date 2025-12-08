@@ -5,10 +5,13 @@ import { Button } from 'react-native'
 import { Ionicons } from '@expo/vector-icons'
 import { Dimensions } from 'react-native'
 import {useLocalSearchParams} from "expo-router"
+import { useState } from 'react'
 
 const { width } = Dimensions.get('window');
 
 const AppDetails = () => {
+
+ 
 
 const SCREENSHOTS = [
   "https://apktodo.io/uploads/2025/4/subway-surfers-apk-1.jpg",
@@ -17,8 +20,8 @@ const SCREENSHOTS = [
 ];
 
   const { param } = useLocalSearchParams();
-  const Param = param ? JSON.parse(param) : null;
-
+  const appParam = param ? JSON.parse(param) : null;
+  console.log('this param',appParam);
   return (
    <ScrollView>
     <Image
