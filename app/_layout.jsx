@@ -12,7 +12,7 @@ export default function RootLayout() {
       
       <Stack screenOptions={{headerShown:false}}>
 
-        <Stack.Screen name="(tabs)" />  
+       <Stack.Screen name="(tabs)" />  
          <Stack.Screen
           name="screens/AppDetails"
           options={{
@@ -26,4 +26,4 @@ export default function RootLayout() {
       </Stack>
     </SafeAreaProvider>
   )
-}
+} 

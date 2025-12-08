@@ -38,7 +38,7 @@ const AppsSection = ({ refreshing }) => {
     });
   }, [router])
 
-  const renderAnnouncement = ({ item }) => (
+  const renderApps = ({ item }) => (
     <Pressable onPress={() => navigateToApptDetails(item)}>
       <View style={{
         flexDirection: "row",
@@ -102,19 +102,19 @@ const AppsSection = ({ refreshing }) => {
         data={apps}
         scrollEnabled={false}
         keyExtractor={(item) => item._id}
-        renderItem={renderAnnouncement}
+        renderItem={renderApps}
       />
       <FlatList
         data={apps}
         scrollEnabled={false}
         keyExtractor={(item) => item._id}
-        renderItem={renderAnnouncement}
+        renderItem={renderApps}
       />
       <FlatList
         data={apps}
         scrollEnabled={false}
         keyExtractor={(item) => item._id}
-        renderItem={renderAnnouncement}
+        renderItem={renderApps}
       />
 
     </ScrollView>
