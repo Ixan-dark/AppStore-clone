@@ -25,7 +25,7 @@ const SCREENSHOTS = [
   return (
    <ScrollView>
     <Image
-      source="https://hotgames.io/data/image/game/subwaysurfers1.png"
+      source={{uri:appParam.appBanner}}
       style={{ width: '100%', height: 220  }}
       contentFit="cover"
 
@@ -38,15 +38,15 @@ const SCREENSHOTS = [
             {/* App Icon */}
          <View>
             <Image
-              source="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu-woI4vfyEx49fhFH_DXMCkF07mS2km9jfQ&s"
+              source={{uri:appParam.appImage}}
               style={{ width: 100, height: 100, borderRadius: 20, marginLeft:16, borderWidth:1, borderColor:"#ccc" }}
               contentFit="cover"
             />
          </View>
             {/* Title and Developer */}
             <View style={{display:"flex", flexDirection:"column", marginLeft:16,}}>
-              <Text style={{fontSize:24, fontWeight:"bold"}}>Subway Surfers</Text>
-              <Text style={{fontSize:16, color:"#555", marginTop:4,}}>Kiloo Games</Text>
+              <Text style={{fontSize:24, fontWeight:"bold"}}>{appParam.name}</Text>
+              <Text style={{fontSize:16, color:"#555", marginTop:4,}}>{appParam.developer}</Text>
 
               
               <View style={{display:"flex", flexDirection:"row", alignItems:"center", gap:10, marginTop:8,}}>
@@ -85,7 +85,7 @@ const SCREENSHOTS = [
        <Text style={{fontSize:16, color:"#555", fontWeight:"bold"}}>
          35k Ratings
        </Text>
-       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>4.5</Text>
+       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>{appParam.rating}</Text>
         <View style={{display:"flex", flexDirection:"row", gap:1, }}>
        <Ionicons name="star-outline" size={16} color="gray" />
        <Ionicons name="star-outline" size={16} color="gray" />
@@ -102,7 +102,7 @@ const SCREENSHOTS = [
        <Text style={{fontSize:16, color:"#555", fontWeight:"bold"}}>
          AGE
        </Text>
-       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>12+</Text>
+       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>{appParam.age}</Text>
         <Text>Years Old</Text>
        
     </View>
@@ -124,7 +124,7 @@ const SCREENSHOTS = [
        <Text style={{fontSize:16, color:"#555", fontWeight:"bold"}}>
          DEVELOPER
        </Text>
-       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>SYBO</Text>
+       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>{appParam.developer}</Text>
         <Text>Sybo Games Aps</Text>
        
      </View>
@@ -135,7 +135,7 @@ const SCREENSHOTS = [
        <Text style={{fontSize:16, color:"#555", fontWeight:"bold"}}>
        LANGUAGE
        </Text>
-       <Text style={{ffontSize:25, fontWeight:"bold"}}>ENG</Text>
+       <Text style={{ffontSize:25, fontWeight:"bold"}}>{appParam.language}</Text>
         <Text>+13 More</Text>
        
      </View>
@@ -146,7 +146,7 @@ const SCREENSHOTS = [
        <Text style={{fontSize:16, color:"#555", fontWeight:"bold"}}>
         SIZE
        </Text>
-       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>346.3</Text>
+       <Text style={{fontSize:25, fontWeight:"bold",color:"#555"}}>{appParam.size}</Text>
         <Text>MB</Text>
        
      </View>
